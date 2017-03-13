@@ -6,3 +6,9 @@ Welcome to the cuckoo wiki!
 * [[<cuckoo>/data/html/report.html|report.html]]
 * [[<cuckoo>/data/html/base-report.html|base-report.html]]
 * [[<cuckoo>/data/html/sections/tie.html|tie.html]]
+
+**Screenshots:**
+
+![Verbose Output](http://imgur.com/2jWXpaC)
+
+![Reporting Output](http://imgur.com/eI7pWLX)
