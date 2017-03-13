@@ -6,7 +6,7 @@ TIE Reporting content for Cuckoo Sandbox.
 
 Successful cuckoo deployment
 
-Successful deployment of [[modules/processing/tie.py|ty.py]] module
+Successful deployment of [[modules/processing/tie.py|tie.py]] module
 
 **Directions**:
 
