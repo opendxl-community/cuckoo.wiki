@@ -15,4 +15,4 @@ TIE Processing module for Cuckoo Sandbox. This module performs the TIE lookup af
 enabled = yes
 ```
 
-Oh...and if you'd like to actually see the results, don't forget to update the reporting module
+Oh...and if you'd like to actually see the results, don't forget to update the [[reporting module|report.html]]
