@@ -9,6 +9,6 @@ Welcome to the cuckoo wiki!
 
 **Screenshots:**
 
-![Verbose Output](http://imgur.com/hKGQUk2)
+![Verbose Output](https://i.vimeocdn.com/portrait/58832_300x300)
 
 ![Reporting Output](http://imgur.com/eI7pWLX)
