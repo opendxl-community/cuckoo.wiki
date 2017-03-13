@@ -3,6 +3,7 @@ Welcome to the cuckoo wiki!
 **Use Cases:** The OpenDXL Cuckoo integration allows the cuckoo analysis engine to query McAfee TIE over DXL for file reputation values. That information is included in the cuckoo results array. Additionally, cuckoo reporting is updated to include results in the HTML report.
 
 **<cuckoo>/modules/tie.py**
+
 Purpose:
      TIE Processing module for Cuckoo Sandbox. This module performs the TIE lookup after the execution occurs in the virtual machine. Class created is TIE(). Results returned in the results.tie[] dictionary.
 
