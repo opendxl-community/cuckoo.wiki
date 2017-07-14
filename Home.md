@@ -6,6 +6,10 @@ Welcome to the cuckoo wiki!
 * [[<cuckoo>/data/html/report.html|report.html]]
 * [[<cuckoo>/data/html/base-report.html|base-report.html]]
 * [[<cuckoo>/data/html/sections/tie.html|tie.html]]
+* [[<cuckoo>/data-private/|tie.html]]
+V2 Files: These additions can be used in cuckoo v2 along with the beta features.
+* [[<cuckoo>/modules/reporting/tieupdate.py|tieupdate.py]]
+
 
 **Screenshots:**
 
